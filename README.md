@@ -11,7 +11,7 @@ I enjoy building hardware and software projects that solve real-world problems. 
 Currently, I am exploring RTL Design, FPGA Development, and Digital System Design while continuously improving my programming and problem-solving skills. I aspire to contribute to semiconductor and embedded technology innovations in the future.
 
 * 🌍  I'm based in Andhra Pradesh, India
-* 🖥️  See my portfolio at [My Portfolio](https://satyaeesa.vercel.app/)
+* 🖥️  See my portfolio at [My Portfolio](https://satya-new-portfolio.vercel.app/)
 * ✉️  You can contact me at [satyaeesa@gmail.com](mailto:satyaeesa@gmail.com)
 * 🧠  I'm currently learning VLSI Design, Verilog HDL, FPGA Development, Embedded Systems, and Data Structures & Algorithms
 * 👥  I'm looking to collaborate on VLSI, Embedded Systems, Robotics, and Open-Source Hardware Projects
